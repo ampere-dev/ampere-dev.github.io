@@ -1,0 +1,28 @@
+# Ampere Development
+
+> Nationwide load bank rental and power testing equipment for data center commissioning, generator testing, and critical power systems.
+
+Ampere Development rents and sells high-capacity load banks and related power distribution equipment. Primary focus is AI data center commissioning, generator testing, UPS/battery testing, and temporary power distribution.
+
+## Key Offerings
+- Resistive load banks (portable 100–700 kW and trailer-mounted up to 3 MW)
+- Liquid-cooled / water-cooled load banks
+- Medium-voltage load banks (4.16 kV and 13.8 kV)
+- DC load banks (including 800 V DC for modern data centers)
+- Server-simulating / rack-mount load banks (4–20 kW)
+- Reactive, capacitive, and electronic load banks
+- T5-compatible tap boxes (compatible with Starline® T5 Track Busway systems)
+- Related accessories and temporary power distribution gear
+
+## Primary Use Cases
+- Data center integrated systems testing (IST) and commissioning
+- Generator acceptance and NFPA 110 testing
+- UPS and battery discharge testing
+- Medium-voltage utility and substation testing
+- Temporary power distribution in data centers and industrial facilities
+
+## Contact
+- Website: https://ampere.dev
+- Phone: 888-345-LOAD
+- Main rental page: https://ampere.dev/load-bank-rental
+- Products: https://ampere.dev/products
