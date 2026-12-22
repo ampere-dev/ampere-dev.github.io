@@ -56,7 +56,6 @@
           "name": "Ampere Development",
           "url": "https://ampere.dev",
           "telephone": "888-345-LOAD",
-          "email": "sales@ampere.dev"
         }
       }
     ]
@@ -353,9 +352,8 @@
             .catch(() => {
                 status.classList.remove('hidden', 'text-green-700');
                 status.classList.add('text-red-700');
-                status.textContent = 'Could not send the form. Email sales@ampere.dev or call 888-345-LOAD.';
-            })
-            .finally(() => { submitBtn.disabled = false; submitBtn.textContent = 'Send Quote Request'; });
+                status.textContent = 'Could not send the form.  Please call 888-345-LOAD.';
+            })            .finally(() => { submitBtn.disabled = false; submitBtn.textContent = 'Send Quote Request'; });
         });
     </script>
 </body>
