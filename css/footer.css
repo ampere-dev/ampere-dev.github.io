@@ -96,3 +96,7 @@ body.home #footer * {
 .social-icons a {
     filter: none;
 }
+
+.copyright .year::after {
+    content: "2027";
+}
