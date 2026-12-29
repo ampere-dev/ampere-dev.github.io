@@ -74,9 +74,9 @@ FWTK.modules.components = function(b){
 		for(var i = 0; i < comp.length; i++) {
 			switch(comp[i]){
 			case 'redactor': b.redactor = _REDACTOR; break;
-			case 'flashuploader': b.flashuploader = _FLASH_UPLOAD; break;
+			case 'flashuploader': b.flashuploader = _FLASH_UP5623; break;
 			case 'colorpicker': b.colorpicker = _COLOR_PICKER; break;
-			case 'fileupload': b.fileuploader = _FILE_UPLOAD; break;
+			case 'fileupload': b.fileuploader = _FILE_UP5623; break;
 			case 'calendar': b.calendar = _CALENDAR; break
 			case 'carousel': b.carousel = _CAROUSEL; break;
 			case 'modal': b.modal = _MODAL; break;

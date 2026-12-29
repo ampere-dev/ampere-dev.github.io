@@ -151,7 +151,7 @@ For questions or feedback about the website:
 For Ampere Development services (load bank rentals, power testing, commissioning, etc.):
 \begin{itemize}
     \item Visit \href{https://ampere.dev/contact}{https://ampere.dev/contact}
-    \item Call 888-345-LOAD
+    \item Call 888-345-5623
     \item Email: info@ampere.dev
 \end{itemize}
 
