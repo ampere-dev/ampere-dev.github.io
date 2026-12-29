@@ -55,7 +55,7 @@
           "@type": "Organization",
           "name": "Ampere Development",
           "url": "https://ampere.dev",
-          "telephone": "888-345-LOAD"
+          "telephone": "888-345-5623"
         }
       }
     ]
@@ -309,7 +309,7 @@
                 </div>
                 <div class="md:col-span-2">
                     <button type="submit" class="bg-yellow-500 text-black font-bold py-3 px-8 rounded-lg hover:bg-yellow-600 text-lg transition shadow-md">Send Quote Request</button>
-                    <p class="text-sm text-gray-500 mt-3">Or call <a href="tel:+18883455623" class="font-bold text-blue-800">888-345-LOAD</a></p>
+                    <p class="text-sm text-gray-500 mt-3">Or call <a href="tel:+18883455623" class="font-bold text-blue-800">888-345-5623</a></p>
                 </div>
                 <p id="quoteFormStatus" class="md:col-span-2 hidden text-lg font-bold" role="status"></p>
             </form>
@@ -427,7 +427,7 @@
             .catch(() => {
                 status.classList.remove('hidden', 'text-green-700');
                 status.classList.add('text-red-700');
-                status.textContent = 'Could not send the form. Please call 888-345-LOAD.';
+                status.textContent = 'Could not send the form. Please call 888-345-5623.';
             })
             .finally(() => { submitBtn.disabled = false; submitBtn.textContent = 'Send Quote Request'; });
         });
@@ -499,7 +499,7 @@
             } catch {
                 submitBtn.disabled = false;
                 submitBtn.textContent = 'Unlock download';
-                messageDiv.innerHTML = '<p class="text-red-600">Something went wrong. Please try again or call 888-345-LOAD.</p>';
+                messageDiv.innerHTML = '<p class="text-red-600">Something went wrong. Please try again or call 888-345-5623.</p>';
             }
         });
     </script>
