@@ -41,19 +41,7 @@
     </script>
 
     <!-- FAQ Schema -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {"@type": "Question", "name": "What is a load bank?", "acceptedAnswer": {"@type": "Answer", "text": "A load bank is a device that simulates an electrical load to test power sources like generators and UPS systems, ensuring reliability under various conditions."}},
-            {"@type": "Question", "name": "Why is load bank testing important?", "acceptedAnswer": {"@type": "Answer", "text": "Load bank testing verifies system performance, prevents wet stacking in generators, ensures compliance with standards, and identifies issues before failures occur."}},
-            {"@type": "Question", "name": "What types of load banks are best for generators?", "acceptedAnswer": {"@type": "Answer", "text": "Resistive load banks are ideal for testing generator capacity at unity power factor. Resistive/reactive load banks simulate mixed real-world loads."}},
-            {"@type": "Question", "name": "How often should load bank testing be performed?", "acceptedAnswer": {"@type": "Answer", "text": "During commissioning and at least annually as part of preventive maintenance (NFPA 110)."}},
-            {"@type": "Question", "name": "Can load banks test UPS systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, resistive and electronic load banks are commonly used to test UPS systems and identify weak battery cells."}}
-        ]
-    }
-    </script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a load bank?", "acceptedAnswer": {"@type": "Answer", "text": "A load bank is a device that simulates an electrical load to test power sources like generators and UPS systems, ensuring reliability under various conditions."}}, {"@type": "Question", "name": "Why is load bank testing important?", "acceptedAnswer": {"@type": "Answer", "text": "Load bank testing verifies system performance, ensures backup power reliability, prevents wet stacking in generators, ensures compliance with standards, and identifies issues before failures occur."}}, {"@type": "Question", "name": "What types of load banks are best for generators?", "acceptedAnswer": {"@type": "Answer", "text": "Resistive load banks are ideal for testing generator capacity and prime mover performance at unity power factor. For realistic load conditions, resistive/reactive load banks simulate mixed loads, while inductive load banks are suitable for testing motor-driven systems."}}, {"@type": "Question", "name": "How often should load bank testing be performed?", "acceptedAnswer": {"@type": "Answer", "text": "Load bank testing should be conducted during system commissioning and at least annually as part of preventive maintenance to ensure ongoing reliability and compliance with standards like NFPA 110."}}, {"@type": "Question", "name": "Can load banks test UPS systems?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, load banks, particularly resistive and electronic load banks, are used to test UPS systems, verifying their ability to handle full loads and identifying weak battery cells for proactive maintenance. <h2 id=\"Load_Bank_Types\" class=\"text-2xl md:text-3xl font-bold mt-12 mb-6\""}}]}</script>
 
     <!-- Favicon & Fonts -->
     <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
@@ -324,7 +312,6 @@
                         <li><a href="#What_are_load_banks" class="hover:underline">What are load banks?</a></li>
                         <li><a href="#Why_conduct_load_banks_tests" class="hover:underline">Why conduct load bank tests?</a></li>
                         <li><a href="#What_happens_during_a_load_bank_test" class="hover:underline">What happens during a load bank test?</a></li>
-                        <li><a href="#Benefits_of_load_bank_testing" class="hover:underline">Benefits of load bank testing</a></li>
                         <li><a href="#Industries_served_by_load_banks" class="hover:underline">Industries served by load banks</a></li>
                         <li><a href="#Frequently_Asked_Questions" class="hover:underline">Frequently asked questions</a></li>
                         <li><a href="#Load_Bank_Types" class="hover:underline">Load bank types</a></li>
@@ -389,6 +376,7 @@
                     <p class="text-lg mb-3 leading-relaxed"><strong>2. Prevents Wet Stacking in Generators:</strong> Prolonged operation under light loads can cause diesel generators to develop “wet stacking,” where unburned fuel or carbon builds up in the exhaust system. This reduces efficiency and risks permanent damage. Running the generator at sufficient load for a few hours corrects this issue.</p>
                     <p class="text-lg mb-3 leading-relaxed"><strong>3. Ensures Standards Compliance:</strong> Standards like the National Fire Protection Association (NFPA) <em>Standard for Emergency and Standby Power Systems</em>, ANSI/NETA <em>Standard for Maintenance Testing Specifications</em>, and Joint Commission requirements mandate load testing for commissioning and maintenance.</p>
                     <p class="text-lg mb-3 leading-relaxed"><strong>4. Tests Integrated Systems:</strong> During data center commissioning, load banks simulate the heat load of critical electrical systems to test mechanical cooling systems. Liquid-cooled load banks verify chiller plants meet design specifications. Integrated system testing reveals issues that component-level or factory testing may miss.</p>
+                    <p class="text-lg mb-3 leading-relaxed"><strong>5. Optimizes Load Management:</strong> Enhances load distribution in prime power applications, ensuring balanced and efficient power delivery.</p>
                     <p class="text-lg mb-8 leading-relaxed"><strong>Why It Matters:</strong> Regular load bank testing ensures backup power systems are ready for emergencies, minimizes downtime, and protects critical operations. It helps maintain compliance, optimize performance, and avoid costly failures.</p>
 
                     <!-- What Happens -->
@@ -400,71 +388,42 @@
                     <img src="/images/load-bank-testing-benefits.webp" alt="Benefits of load bank testing" class="w-full md:w-2/3 mx-auto rounded-lg shadow mb-8" loading="lazy">
 
                     <!-- Benefits -->
-                    <h2 id="Benefits_of_load_bank_testing" class="text-2xl md:text-3xl font-bold mt-12 mb-6">Benefits of Load Bank Testing</h2>
-                    <p class="text-lg mb-4 leading-relaxed">Annual load bank testing is essential to ensure the <strong>backup power reliability</strong> and performance of UPS systems and generators. Regular testing helps identify issues early and maintains optimal operation. Key benefits include:</p>
-                    <ol class="list-decimal list-inside text-lg space-y-3 mb-8 leading-relaxed">
-                        <li><strong>Verifies System Performance</strong>: Confirms that the UPS or generator can handle its full rated load, ensuring dependable operation during critical situations.</li>
-                        <li><strong>Wet Stacking Prevention in Generators</strong>: Prolonged operation under light loads can cause diesel generators to develop "wet stacking," where unburned fuel or carbon builds up in the exhaust system. This reduces efficiency and risks permanent damage. Running the generator at sufficient load for a few hours corrects this issue.</li>
-                        <li><strong>Early Problem Detection</strong>: Identifies potential issues before they escalate, reducing repair costs and preventing major system failures.</li>
-                        <li><strong>Ensures Cooling System Efficiency</strong>: Validates that cooling systems perform effectively under load, preventing overheating during extended operation.</li>
-                        <li><strong>Supports Commissioning</strong>: Facilitates the commissioning of turbines and diesel generators, ensuring they meet operational standards before deployment.</li>
-                        <li><strong>Optimizes Load Management</strong>: Enhances load distribution in prime power applications, ensuring balanced and efficient power delivery.</li>
-                    </ol>
-
                     <!-- Industries -->
                     <h2 id="Industries_served_by_load_banks" class="text-2xl md:text-3xl font-bold mt-12 mb-6">Industries Served By Load Banks</h2>
                     <div class="overflow-x-auto mb-8">
-                        <table class="lb-table w-full text-sm border border-gray-300">
-                            <caption class="font-bold text-lg py-3 text-center">Applications in Alternative Energy and Power Systems</caption>
-                            <thead>
-                                <tr>
-                                    <th class="p-3 text-left border">Alternative</th>
-                                    <th class="p-3 text-left border">Battery Systems</th>
-                                    <th class="p-3 text-left border">Fuel Cells</th>
-                                    <th class="p-3 text-left border">Diesel Generators</th>
-                                    <th class="p-3 text-left border">UPS's</th>
-                                    <th class="p-3 text-left border">Healthcare</th>
-                                    <th class="p-3 text-left border">Maritime</th>
-                                    <th class="p-3 text-left border">Power Electronics</th>
-                                    <th class="p-3 text-left border">DOD</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td class="p-2 border">Wind Farms</td><td class="p-2 border">Switchgear</td><td class="p-2 border">Sales / Service</td><td class="p-2 border">Sales / Service</td><td class="p-2 border">Sales / Service</td><td class="p-2 border">Hospitals</td><td class="p-2 border">Shipyards</td><td class="p-2 border">Testing Labs</td><td class="p-2 border">Submarines</td></tr>
-                                <tr><td class="p-2 border">Solar</td><td class="p-2 border">Valve Regulated</td><td class="p-2 border">Manufacturing</td><td class="p-2 border">Manufacturing</td><td class="p-2 border">Manufacturing</td><td class="p-2 border">Pharmaceuticals</td><td class="p-2 border">Drydock</td><td class="p-2 border">Universities</td><td class="p-2 border">Port Power</td></tr>
-                                <tr><td class="p-2 border">Geothermal</td><td class="p-2 border">Gel</td><td class="p-2 border">Controls</td><td class="p-2 border">Controls</td><td class="p-2 border">Controls</td><td class="p-2 border">Surgery Centers</td><td class="p-2 border">Cruise Ships</td><td class="p-2 border">Automation</td><td class="p-2 border">Base Ports</td></tr>
-                                <tr><td class="p-2 border">Hydro</td><td class="p-2 border">Chargers</td><td class="p-2 border">Solid Oxide</td><td class="p-2 border">Hydroelectric</td><td class="p-2 border">IST</td><td class="p-2 border">Treatment Facilities</td><td class="p-2 border">Power Barge</td><td class="p-2 border">Automobile</td><td class="p-2 border">DOE</td></tr>
-                                <tr><td class="p-2 border">Tidal</td><td class="p-2 border">Flooded</td><td class="p-2 border">Proton Exchange</td><td class="p-2 border">Blackstart</td><td class="p-2 border">Batteries</td><td class="p-2 border">Nursing Homes</td><td class="p-2 border">Workboats</td><td class="p-2 border">Rail and Transit</td><td class="p-2 border">R&D</td></tr>
-                                <tr><td class="p-2 border">Wave</td><td class="p-2 border">Sales / Service</td><td class="p-2 border">Alkaline Fuel Cell</td><td class="p-2 border">Supermarkets</td><td class="p-2 border">N/A</td><td class="p-2 border">Urgent Care</td><td class="p-2 border">Cold Ironing</td><td class="p-2 border">Power Supplies</td><td class="p-2 border">GSA</td></tr>
-                                <tr><td class="p-2 border">Biomass</td><td class="p-2 border">Manufacturing</td><td class="p-2 border">Direct Methanol</td><td class="p-2 border">Water Treatment</td><td class="p-2 border">N/A</td><td class="p-2 border">Blood Banks</td><td class="p-2 border">Shorepower</td><td class="p-2 border">N/A</td><td class="p-2 border">N/A</td></tr>
-                            </tbody>
-                        </table>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left mb-8">
+                <div class="bg-white p-6 rounded shadow">
+                    <h3 class="text-xl font-bold mb-2">Data Centers &amp; Colocation</h3>
+                    <p>Hall-level IST on LV and MV feeds, rack PDU heat on 19-inch rails, liquid/CHW loop proofing before IT moves in, DC and 800 V HVDC architecture. Mixed halls run on one ticket.</p>
+                </div>
+                <div class="bg-white p-6 rounded shadow">
+                    <h3 class="text-xl font-bold mb-2">Hospitals &amp; Healthcare</h3>
+                    <p>Standby generator acceptance under NFPA 110, UPS and battery strings for surgical and ICU loads, emergency power path validation before surveys.</p>
+                </div>
+                <div class="bg-white p-6 rounded shadow">
+                    <h3 class="text-xl font-bold mb-2">Industrial &amp; Manufacturing</h3>
+                    <p>Genset PM at real kW instead of blocked-in running, motor-driven plant load with inductive setups, oil &amp; gas (FPSO, rigs, refineries, LNG), mining power.</p>
+                </div>
+                <div class="bg-white p-6 rounded shadow">
+                    <h3 class="text-xl font-bold mb-2">Telecom &amp; Commercial Buildings</h3>
+                    <p>Cell tower standby power, colocation and container facilities, and commissioning support for electrical contractors, general contractors, and engineering firms.</p>
+                </div>
+                <div class="bg-white p-6 rounded shadow">
+                    <h3 class="text-xl font-bold mb-2">Maritime &amp; Aviation</h3>
+                    <p>Shipyards, drydocks, cruise and workboat commissioning support; hangar ground-power testing at 400 Hz. Job-specific setups quoted per spec.</p>
+                </div>
+                <div class="bg-white p-6 rounded shadow">
+                    <h3 class="text-xl font-bold mb-2">Utility &amp; Renewables</h3>
+                    <p>MV pad testing at 4.16 / 13.8 kV, blackstart and island-mode validation, wind/solar/battery interconnection testing under IEEE 1547.</p>
+                </div>
+                <div class="bg-white p-6 rounded shadow">
+                    <h3 class="text-xl font-bold mb-2">Defense, Labs &amp; Microgrids</h3>
+                    <p>Submarine and base-port power validation, university research cells, R&amp;D automation loads, campus and institutional microgrid commissioning.</p>
+                </div>
+            </div>
                     </div>
                     <div class="overflow-x-auto mb-10">
-                        <table class="lb-table w-full text-sm border border-gray-300">
-                            <caption class="font-bold text-lg py-3 text-center">Applications in Industrial and Infrastructure Sectors</caption>
-                            <thead>
-                                <tr>
-                                    <th class="p-3 text-left border">Aerospace</th>
-                                    <th class="p-3 text-left border">Oil & Gas</th>
-                                    <th class="p-3 text-left border">Utilities</th>
-                                    <th class="p-3 text-left border">Mining</th>
-                                    <th class="p-3 text-left border">Telecom</th>
-                                    <th class="p-3 text-left border">Commercial</th>
-                                    <th class="p-3 text-left border">Turbines</th>
-                                    <th class="p-3 text-left border">Data Centers</th>
-                                    <th class="p-3 text-left border">Nuclear</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr><td class="p-2 border">NASA</td><td class="p-2 border">FPSO</td><td class="p-2 border">CHP</td><td class="p-2 border">Generators</td><td class="p-2 border">Cell Towers</td><td class="p-2 border">Electrical Contractor</td><td class="p-2 border">Sales / Service</td><td class="p-2 border">Building Owner</td><td class="p-2 border">UPS</td></tr>
-                                <tr><td class="p-2 border">Aircraft</td><td class="p-2 border">Rigs</td><td class="p-2 border">Island Grid</td><td class="p-2 border">Blackstart</td><td class="p-2 border">Standby Power</td><td class="p-2 border">General Contractor</td><td class="p-2 border">Manufacturing</td><td class="p-2 border">Container</td><td class="p-2 border">Batteries</td></tr>
-                                <tr><td class="p-2 border">Military</td><td class="p-2 border">Refineries</td><td class="p-2 border">Switchgear</td><td class="p-2 border">UPS</td><td class="p-2 border">Switchgear</td><td class="p-2 border">Commissioning Firms</td><td class="p-2 border">Controls</td><td class="p-2 border">Colocation</td><td class="p-2 border">Generators</td></tr>
-                                <tr><td class="p-2 border">Airport</td><td class="p-2 border">LNG Plant</td><td class="p-2 border">Blackstart</td><td class="p-2 border">Switchgear</td><td class="p-2 border">Batteries</td><td class="p-2 border">Engineering Firms</td><td class="p-2 border">Blackstart</td><td class="p-2 border">Blackstart</td><td class="p-2 border">Controls</td></tr>
-                                <tr><td class="p-2 border">N/A</td><td class="p-2 border">N/A</td><td class="p-2 border">Substation</td><td class="p-2 border">N/A</td><td class="p-2 border">N/A</td><td class="p-2 border">Defense Contractors</td><td class="p-2 border">Hydroelectric</td><td class="p-2 border">Facilities</td><td class="p-2 border">Blackstart</td></tr>
-                                <tr><td class="p-2 border">N/A</td><td class="p-2 border">N/A</td><td class="p-2 border">Excitation</td><td class="p-2 border">N/A</td><td class="p-2 border">N/A</td><td class="p-2 border">N/A</td><td class="p-2 border">N/A</td><td class="p-2 border">IST</td><td class="p-2 border">IST</td></tr>
-                            </tbody>
-                        </table>
+                        
                     </div>
 
                     <!-- FAQ -->
