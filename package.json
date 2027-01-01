@@ -1,0 +1,24 @@
+{
+  "name": "ampere-dev.github.io",
+  "version": "1.0.0",
+  "description": "\\documentclass{article} \\usepackage[margin=1in]{geometry} \\usepackage{hyperref} \\usepackage{xcolor} \\usepackage{listings} \\usepackage{inconsolata}",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ampere-dev/ampere-dev.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ampere-dev/ampere-dev.github.io/issues"
+  },
+  "homepage": "https://github.com/ampere-dev/ampere-dev.github.io#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

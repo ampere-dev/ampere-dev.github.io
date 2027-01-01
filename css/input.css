@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Optional: make your Ubuntu font work as a utility */
+@theme {
+  --font-ubuntu: "Ubuntu", sans-serif;
+}
